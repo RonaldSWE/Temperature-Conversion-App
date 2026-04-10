@@ -13,7 +13,11 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ronaldswe9112.UnitConverter",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -21,10 +25,16 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.ronaldswe9112.UnitConverter"
     },
     "web": {
       "favicon": "./assets/Temperature conversion logo design.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "bd2bf3f4-bd0f-4995-a766-7001b360f94e"
+      }
     }
   }
 }
